@@ -15,7 +15,6 @@ Previously at Nacsoft, where I started as an intern, became a software developme
 - **Backend:** C#, ASP.NET Core, Python, Flask, SQL Server
 - **Frontend:** TypeScript, JavaScript, Next.js
 - **AI/ML:** scikit-learn, TensorFlow, OpenCV, LLM APIs
-- **Workflow:** Bimser Synergy, Jira, Git
 - **Tools:** Git, Docker, pytest, Jira, Bimser Synergy
 
 ## Education
